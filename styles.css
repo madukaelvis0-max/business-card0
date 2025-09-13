@@ -1,0 +1,45 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    border: 5px solid cornsilk;
+    }
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #283618;
+    color: #FEFAE0;
+    border: 6px solid cornsilk;
+    font-weight: bold;
+    border-radius: 5px;
+    text-shadow: 2px 2px black;
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.card:hover {
+  background-color: darkblue; /* Change background color on hover */
+  transform: scale(1.05);   /* Slightly enlarge the button on hover */
+  transition: all 0.3s ease; /* Smooth transition for the changes */
+}
